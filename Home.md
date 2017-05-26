@@ -45,11 +45,7 @@ These features are soon to be developed, either on stream or merged from collabo
 
 
 ## Install and Configuration
-note: current install and setup is aimed towards contributors. The wiki will provide high level instructions for end users.
 
-### Debian 
-
-#### Install
 
 
 ## License
